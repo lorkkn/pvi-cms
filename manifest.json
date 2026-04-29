@@ -1,0 +1,21 @@
+{
+  "name": "Students CMS",
+  "short_name": "CMS",
+  "description": "Система управління студентами",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#9b9b9b",
+  "icons": [
+    {
+      "src": "pfp.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "pfp.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

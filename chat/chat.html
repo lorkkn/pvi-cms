@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="../styles.css" />
+    <link rel="stylesheet" href="chat.css" />
+    <link rel="manifest" href="../manifest.json" />
+  </head>
+  <body>
+    <div class="container_top">
+      <a href="../index.html">CMS</a>
+      <div class="right_bar">
+        <div class="not_div dropdown2">
+          <a href="chat.html">
+            <img class="bell" src="../not.png" alt="Notifications" />
+          </a>
+          <div class="reddot"></div>
+        </div>
+
+        <div class="dropdown1">
+          <img class="profile_pic" src="../pfp.png" />
+          <div class="dropdown1-content1">
+            <p>Profile</p>
+            <p id="logout-btn">Log Out</p>
+          </div>
+          <p>Oleh Matsiuk</p>
+        </div>
+      </div>
+    </div>
+    <div class="container">
+      <div class="leftdiv">
+        <a href="../dashboard.html">Dashboard</a>
+        <a href="../index.html">Students</a>
+        <a href="../tasks.html">Tasks</a>
+      </div>
+
+      <div class="rightdiv">
+        <h1 class="page-title">Messages</h1>
+
+        <div class="chat-container-new">
+          <div class="left-panel-new">
+            <div class="lp-header">
+              <span class="lp-title">Chat room</span>
+              <span class="lp-new-btn" id="new-room-btn">+ New chat room</span>
+            </div>
+            <div class="lp-room-list" id="rooms-list"></div>
+          </div>
+
+          <div class="right-panel-new">
+            <div class="rp-room-name" id="current-room-title">
+              Chat room Name
+            </div>
+
+            <div class="rp-members-section">
+              <div class="rp-label">Members</div>
+              <div class="rp-members-list" id="members-list"></div>
+            </div>
+
+            <div class="rp-label">Messages</div>
+
+            <div class="rp-messages-area" id="messages-container"></div>
+
+            <div class="rp-input-area">
+              <input type="text" id="chat-input" placeholder="" />
+              <button id="send-btn">
+                <p>></p>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div id="inviteModal" class="modal">
+          <div class="warning">
+            <p>Add Member</p>
+            <button id="closeInviteModalCross" class="button">⨯</button>
+          </div>
+          <div
+            id="invite-students-list"
+            style="padding: 10px; max-height: 300px; overflow-y: auto"
+          ></div>
+        </div>
+      </div>
+    </div>
+
+    <script src="http://localhost:3000/socket.io/socket.io.js"></script>
+    <script src="chat.js"></script>
+  </body>
+</html>

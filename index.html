@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="manifest" href="manifest.json" />
+  </head>
+  <body>
+    <div class="container_top">
+      <a href="index.html">CMS</a>
+      <div class="right_bar">
+        <div class="not_div dropdown2">
+          <a href="chat/chat.html">
+            <img class="bell" src="not.png" alt="Notifications" />
+          </a>
+          <div class="reddot"></div>
+          <div class="dropdown2-content2" id="notifications-list">
+          </div>
+        </div>
+
+        <div class="dropdown1">
+          <img class="profile_pic" src="pfp.png" />
+          <div class="dropdown1-content1">
+            <p>Profile</p>
+            <p id="logout-btn" style="cursor: pointer">Log Out</p>
+          </div>
+          <p>Oleh Matsiuk</p>
+        </div>
+      </div>
+    </div>
+    <div class="container">
+      <div class="leftdiv">
+        <a href="dashboard.html">Dashboard</a>
+        <a href="index.html"><b>Students</b></a>
+        <a href="tasks.html">Tasks</a>
+      </div>
+      <div class="rightdiv">
+        <a href="index.html">Students</a>
+        <div class="plus_div">
+          <button class="plus button">+</button>
+        </div>
+        <table>
+          <tr>
+            <th><input type="checkbox" id="selectAllCheckbox" /></th>
+            <th>Group</th>
+            <th>Name</th>
+            <th>Gender</th>
+            <th>Birthday</th>
+            <th>Status</th>
+            <th>Options</th>
+          </tr>
+          <tr>
+            <td><input type="checkbox" /></td>
+            <td>PZ-23</td>
+            <td>Oleh Matsiuk</td>
+            <td>M</td>
+            <td>17.03.2007</td>
+            <td><div class="status status_off"></div></td>
+            <td>
+              <div>
+                <button class="button pensil">
+                  <img src="pencil.png" alt="pencil" />
+                </button>
+                <button class="button delete">⨯</button>
+              </div>
+            </td>
+          </tr>
+          <tr>
+            <td><input type="checkbox" /></td>
+            <td>PZ-23</td>
+            <td>Jon Jones</td>
+            <td>F</td>
+            <td>11.09.2001</td>
+            <td><div class="status status_on"></div></td>
+            <td>
+              <div>
+                <button class="button pensil">
+                  <img src="pencil.png" alt="pencil" />
+                </button>
+                <button class="button delete">⨯</button>
+              </div>
+            </td>
+          </tr>
+          <tr>
+            <td><input type="checkbox" /></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+          </tr>
+          <tr>
+            <td><input type="checkbox" /></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+          </tr>
+        </table>
+
+        <div class="navigator">
+          <div class="button"><p>&lt;</p></div>
+          <div class="button"><p>1</p></div>
+          <div class="button"><p>2</p></div>
+          <div class="button"><p>3</p></div>
+          <div class="button"><p>4</p></div>
+          <div class="button"><p>&gt;</p></div>
+        </div>
+      </div>
+    </div>
+    <div id="deleteModal" class="modal">
+      <div class="warning">
+        <p>Warning</p>
+        <button id="cancelDeleteCross" class="button">⨯</button>
+      </div>
+      <p id="deleteMessage">Are you sure you want to delete this student?</p>
+      <div class="modal_bottom">
+        <button id="cancelDelete" class="button">Cancel</button>
+        <button id="confirmDelete" class="button">Ok</button>
+      </div>
+    </div>
+
+    <div id="studentModal" class="modal">
+      <div class="warning">
+        <p id="studentModalTitle">Add student</p>
+        <button id="closeStudentModalCross" class="button">⨯</button>
+      </div>
+
+      <form id="studentForm" class="student-form">
+        <input type="hidden" id="studentId" name="id" />
+
+        <div class="form-row">
+          <label for="studentGroup">Group</label>
+          <select id="studentGroup" name="group" required>
+            <option value="" disabled selected>Select Group</option>
+            <option value="PZ-21">PZ-21</option>
+            <option value="PZ-22">PZ-22</option>
+            <option value="PZ-23">PZ-23</option>
+          </select>
+        </div>
+
+        <div class="form-row">
+          <label for="studentFirstName">First name</label>
+          <input type="text" id="studentFirstName" name="firstName" required />
+        </div>
+
+        <div class="form-row">
+          <label for="studentLastName">Last name</label>
+          <input type="text" id="studentLastName" name="lastName" required />
+        </div>
+
+        <div class="form-row">
+          <label for="studentGender">Gender</label>
+          <select id="studentGender" name="gender" required>
+            <option value="" disabled selected>Select Gender</option>
+            <option value="M">Male</option>
+            <option value="F">Female</option>
+          </select>
+        </div>
+
+        <div class="form-row">
+          <label for="studentBirthday">Birthday</label>
+          <input type="date" id="studentBirthday" name="birthday" required />
+        </div>
+
+        <div class="modal_bottom">
+          <button type="button" id="closeStudentModalBtn" class="button">
+            Cancel
+          </button>
+          <button type="submit" id="saveStudentBtn" class="button">
+            Create
+          </button>
+        </div>
+      </form>
+    </div>
+    <script src="index.js"></script>
+  </body>
+</html>
